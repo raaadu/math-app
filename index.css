@@ -1,0 +1,228 @@
+:root {
+  --background: #f5f7fa;
+  --foreground: #333;
+  --primary: #6b9ac4;
+  --secondary: #a8c0aa;
+  --muted: #dfe5ec;
+  --accent: #d6caeb;
+  --radius: 0.8rem;
+  --transition: all 0.3s ease;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+  margin: 0;
+  padding: 0;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: var(--primary);
+}
+
+.nav-links a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: var(--primary);
+}
+
+/* HERO SECTION */
+.hero {
+  text-align: center;
+  padding: 5rem 2rem 3rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 2.3rem;
+  color: #2b2b2b;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.btn-primary:hover {
+  background-color: #588ab6;
+}
+
+.btn-secondary {
+  background-color: white;
+  color: var(--foreground);
+  border: 1px solid #ccc;
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.btn-secondary:hover {
+  background-color: var(--muted);
+}
+
+/* FEATURES SECTION */
+.features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 3rem 2rem 4rem;
+  background-color: var(--muted);
+}
+
+.card {
+  background-color: white;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 2rem;
+  text-align: center;
+  width: 250px;
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.icon {
+  font-size: 2rem;
+  margin-bottom: 0.6rem;
+}
+
+.card h3 {
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 1rem 0;
+  color: #777;
+  font-size: 0.85rem;
+  background-color: #f1f3f6;
+}
+.content {
+  padding: 3rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.narrow {
+  max-width: 500px;
+}
+
+.problem-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  justify-content: center;
+}
+
+.problem-card {
+  background-color: white;
+  padding: 1.2rem 1.4rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--foreground);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  transition: var(--transition);
+}
+
+.problem-card:hover {
+  transform: translateY(-4px);
+  background-color: var(--muted);
+}
+
+.input-box {
+  width: 100percent;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
+
+.hint-box {
+  background-color: var(--muted);
+  padding: 1.2rem;
+  border-radius: var(--radius);
+  margin-top: 1rem;
+}
+
+.summary-box, .progress-card {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  margin-top: 1.5rem;
+}
+
+.progress-bar {
+  background-color: #ddd;
+  height: 14px;
+  border-radius: var(--radius);
+  margin-top: 0.8rem;
+}
+
+.progress-fill {
+  background-color: var(--primary);
+  height: 100percent;
+  border-radius: var(--radius);
+}
+
+.badge-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.2rem;
+}
